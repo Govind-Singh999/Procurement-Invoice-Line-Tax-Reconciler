@@ -1,0 +1,10 @@
+{
+  "lines": [
+    {
+      "qty": 2,
+      "unit_cents": 100,
+      "tax_bps": 500
+    }
+  ],
+  "declared_cents": 210
+}
